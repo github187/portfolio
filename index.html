@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集 | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- 导航 -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Portfolio</a>
+            <ul class="nav-links">
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="menu-toggle" aria-label="菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 头部区域 -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>你好，我是 <span class="highlight">开发者</span></h1>
+                <p class="subtitle">热爱创造，专注于构建优秀的数字体验</p>
+                <a href="#projects" class="btn btn-primary">查看项目</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    我是一名充满热情的开发者，专注于 Web 开发和数字产品设计。
+                    我相信好的技术应该服务于用户，让复杂的事情变得简单。
+                </p>
+                <div class="skills">
+                    <div class="skill-item">
+                        <h3>前端开发</h3>
+                        <p>HTML, CSS, JavaScript, React, Vue</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>后端开发</h3>
+                        <p>Node.js, Python, PostgreSQL</p>
+                    </div>
+                    <div class="skill-item">
+                        <h3>设计</h3>
+                        <p>Figma, UI/UX, 响应式设计</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">项目展示</h2>
+            <div class="projects-grid" id="projects-grid">
+                <!-- 项目将通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">联系我</h2>
+            <div class="contact-content">
+                <p class="contact-text">
+                    如果您对我的作品感兴趣，或者有任何合作想法，欢迎联系我！
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:your@email.com" class="contact-link">
+                        <span class="icon">✉</span>
+                        <span>your@email.com</span>
+                    </a>
+                    <a href="https://github.com" target="_blank" class="contact-link">
+                        <span class="icon">⌨</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" class="contact-link">
+                        <span class="icon">💼</span>
+                        <span>LinkedIn</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/projects.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
